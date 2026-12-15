@@ -10,7 +10,7 @@ project conventions change.
   runtime assumptions, deployment flow, or sprint status change.
 - Treat `oip-web-backend` as the REST Backend-for-Frontend for OIP. It translates IT-domain needs
   into calls toward SIE services such as `sie-definition-manager` and
-  `sis-blackboard-manager`.
+  `sie-blackboard-manager`.
 - Preserve the current stack unless explicitly asked otherwise: Java 25, Spring Boot 3.5.x, Maven,
   PostgreSQL, Liquibase, Spring Security with custom JWT bearer filter and service, Docker,
   Kubernetes, and Helm.

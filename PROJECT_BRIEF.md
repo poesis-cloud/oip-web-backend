@@ -6,7 +6,7 @@
 
 `oip-web-backend` is the REST API backend for the Organizational Intelligence Platform (OIP).
 It acts as a Backend-for-Frontend (BFF) between `oip-web-frontend` and the SIE services
-(`sie-definition-manager`, `sis-blackboard-manager`), translating the
+(`sie-definition-manager`, `sie-blackboard-manager`), translating the
 Generative System Model (GSM) for the IT governance domain. It exposes appraisal
 indicator APIs, governance framework APIs, and GSM definition query endpoints, with
 tenant-aware caching.
@@ -21,7 +21,7 @@ OIP operationalises GSM-governed IT governance for enterprises. The backend:
   SAFe, ITIL, GDPR, NIS2, and DORA.
 - Delegates GSM definition queries to `sie-definition-manager` (Ascription lifecycle,
   Archetype resolution).
-- Delegates definition sourcing queries to `sis-blackboard-manager`.
+- Delegates definition sourcing queries to `sie-blackboard-manager`.
 - Caches aggregated payloads per tenant+indicator; TTL is configurable per environment.
 
 ## 3. Tech Stack
@@ -53,7 +53,7 @@ OIP operationalises GSM-governed IT governance for enterprises. The backend:
 +----------+----------------------------+---------------+
            | REST/HTTP                  | REST/HTTP
 +----------v-----------+   +-----------v---------------+
-| sie-definition-       |   | sis-blackboard-manager    |
+| sie-definition-       |   | sie-blackboard-manager    |
 | manager               |   |                           |
 | (GSM / Ascription)    |   | (definition sourcing)     |
 +-----------------------+   +---------------------------+
@@ -116,7 +116,7 @@ OIP operationalises GSM-governed IT governance for enterprises. The backend:
 
 - No controllers or service implementations.
 - No caching configuration.
-- No integration with `sie-definition-manager` or `sis-blackboard-manager`.
+- No integration with `sie-definition-manager` or `sie-blackboard-manager`.
 
 **What's next (Sprint 1):**
 
