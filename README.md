@@ -66,3 +66,10 @@ See [ops/README.md](ops/README.md) for Helm install commands, secrets policy, an
 ```bash
 mvn verify
 ```
+
+<!-- roadmap:start -->
+## Roadmap
+
+![Roadmap](docs/roadmap.svg)
+
+<!-- roadmap:end -->
