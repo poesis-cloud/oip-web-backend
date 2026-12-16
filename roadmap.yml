@@ -1,0 +1,7 @@
+scope: product
+name: OIP Web Backend
+repos: [oip-web-backend]
+milestones:
+  - version: v0.1.0
+    current: true
+  - version: v1.0.0
